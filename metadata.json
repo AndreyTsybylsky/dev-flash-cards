@@ -1,0 +1,6 @@
+{
+  "name": "DevDeck",
+  "description": "Android app for learning technical material using flashcards and spaced repetition (SM-2).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
